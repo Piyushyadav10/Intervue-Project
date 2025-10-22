@@ -30,7 +30,7 @@ A real-time video conferencing and collaborative code editor platform for techni
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/prashantk1912/video-interview-platform.git
+git clone (https://github.com/Piyushyadav10/Intervue-Project.git)
 cd video-interview-platform 
 ```
 
